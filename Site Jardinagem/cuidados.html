@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlanTerra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header">
+        <img src="resources/logo.png">
+        <span>PlanTerra</span>
+    </header>
+
+    <aside class="aside">
+        <nav>
+            <ul class="menu-vertical">
+                <li>
+                    <a href="index.html">
+                        <img src="resources/home.png">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="plantas.html">
+                        <img src="resources/planta.png">
+                        Plantas
+                    </a>
+                </li>
+                <li>
+                    <a href="mudas.html">
+                        <img src="resources/planta.png" alt="">
+                        Mudas
+                    </a>
+                </li>
+                <li>
+                    <a href="frutiferas.html">
+                        <img src="resources/planta.png">
+                        Frutíferas
+                    </a>
+                </li>
+                <li >
+                    <a href="vasos.html">
+                        <img src="resources/planta.png">
+                        Vasos
+                    </a>
+                </li>
+                <li>
+                    <a href="jardineiras.html">
+                        <img src="resources/planta.png">
+                        Jardineiras
+                    </a>
+                </li>
+                <li>
+                    <a href="fertilizantes.html">
+                        <img src="resources/fertilizante.png">
+                        Fertilizante
+                    </a>
+                </li>
+                <li id="item_atual">
+                    <a href="cuidados.html">
+                        <img src="resources/fertilizante.png">
+                        Cuidados
+                    </a>
+                </li>
+                <li>
+                    <a href="servicos.html">
+                        <img src="resources/servico.png">
+                        Serviços
+                    </a>
+                </li>
+                <li>
+                    <a href="contatos.html">
+                        <img src="resources/contato.png">
+                        Contato
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main cuidado">
+        
+        <div class="btns_cuidados">
+            <button onclick="ExibirPlantas()" class="btn_escolha_plantas">Escolha das Plantas</button>
+            <button onclick="ExibirRega()" class="btn_rega_adequada">Rega Adequada</button>
+            <button onclick="ExibirSolo()" class="btn_solo_adubacao">Solo e Adubação</button>
+            <button onclick="ExibirPoda()" class="btn_manutencao_poda">Manutenção e Poda</button>
+        </div>
+
+        <div class="cuidados">
+            <div id="dv_verde" class="fundo fundo_verde">
+
+                <h1> 🌱 Escolha das Plantas Certas</h1>
+                <div class="dicas">
+                    <div class="dica">
+                        <img src="resources/solo-fertil.jpg" >
+                        <p>Observe o clima da sua regiao(sol, sombra, umidade).</p>
+                    </div>
+                    <div class="dica">
+                        <img src="resources/nativa.jpg" >
+                        <p>Prefira Especies Nativas pois se adptam melhor ao clima </p>
+
+                    </div>
+                    <div class="dica">
+                        <img src="resources/suculenta.jpg">
+                        <p>Se nao tiver tempo e experiencia, a suculenta pode ser uma opção perfeita, para cuidadores de primeira viagem 
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+            
+            <div id="dv_azul" class="fundo fundo_azul">
+                <h1> 💧 Rega Adequada </h1>
+
+                <div class="dicas">
+                    <div class="dica">
+                        <img src="resources/solo_encharcado.png" >
+                        <p>Evite encharcar o solo.
+                            Execesso de agua apodrece as raizes.
+                        </p>
+                    </div>
+                    <div class="dica">
+                        <img src="resources/periodos.png" >
+                        <p>Regue de manha cedo ou fim de tarde </p>
+
+                    </div>
+                    <div class="dica">
+                        <img src="resources/solo.jpg">
+                        <p>
+                            Verifique a umidade do solo antes de regar.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="dv_marrom" class="fundo fundo_marrom">
+                <h1> ✂️ Manutenção e Poda </h1>
+                
+                <div class="dicas">
+                    <div class="dica">
+                        <img src="resources/solo-fertil.jpg" >
+                        <p>Observe o clima da sua regiao(sol, sombra, umidade).</p>
+                    </div>
+                    <div class="dica">
+                        <img src="resources/nativa.jpg" >
+                        <p>Prefira Especies Nativas pois se adptam melhor ao clima </p>
+
+                    </div>
+                    <div class="dica">
+                        <img src="resources/suculenta.jpg">
+                        <p>Se nao tiver tempo e experiencia, a suculenta pode ser uma opção perfeita, para cuidadores de primeira viagem 
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="dv_amarelo" class="fundo fundo_amarelo">
+                <h1>🌿 Cuidados Com Solo e Adubação</h1>
+                
+                <div class="dicas">
+                    <div class="dica">
+                        <img src="resources/solo-fertil.jpg" >
+                        <p>Observe o clima da sua regiao(sol, sombra, umidade).</p>
+                    </div>
+                    <div class="dica">
+                        <img src="resources/nativa.jpg" >
+                        <p>Prefira Especies Nativas pois se adptam melhor ao clima </p>
+
+                    </div>
+                    <div class="dica">
+                        <img src="resources/suculenta.jpg">
+                        <p>Se nao tiver tempo e experiencia, a suculenta pode ser uma opção perfeita, para cuidadores de primeira viagem 
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <span>Todos os direitos reservados &copy; 2025 por PlanTerra.</span>
+    </footer>
+    
+
+</body>
+</html>
+<script>
+
+    function ExibirPlantas() {
+
+        //exibir//
+
+        document.getElementById("dv_verde").style.display = "flex";
+
+        //ocultar//
+
+
+        document.getElementById("dv_azul").style.display ="none";
+        document.getElementById("dv_marrom").style.display ="none";
+        document.getElementById("dv_amarelo").style.display ="none";
+    }
+
+    function ExibirRega() {
+        //exibir//
+
+        document.getElementById("dv_azul").style.display = "flex";
+
+
+        //ocultar//
+        document.getElementById("dv_verde").style.display = "none";
+        document.getElementById("dv_marrom").style.display = "none";
+        document.getElementById("dv_amarelo").style.display = "none";
+        
+        
+    }
+
+    function ExibirSolo() {
+        //exibir//
+        document.getElementById("dv_marrom").style.display = "flex";
+        //ocultar//
+        document.getElementById("dv_azul").style.display = "none";
+        document.getElementById("dv_amarelo").style.display = "none";
+        document.getElementById("dv_verde").style.display = "none";
+
+    }
+
+    function ExibirPoda() {
+        //exibir//
+        document.getElementById("dv_amarelo").style.display = "flex";
+        //ocultar//
+        document.getElementById("dv_verde").style.display = "none";
+        document.getElementById("dv_azul").style.display = "none";
+        document.getElementById("dv_marrom").style.display = "none";
+        
+    }
+   
+
+</script>

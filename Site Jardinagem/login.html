@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="quadrado-meio">
+        <div class="marrom">
+            <div class="logo-container">
+                <img src="resources" alt="Logo" class="logo">
+            </div>
+            <div class="circulo"></div>
+            <img src="resources/logo.png" alt="Boneco" class="boneco">
+        </div>
+        <div class="form-section">
+            <h1 class="bemvindo">Bem-Vindo<br>ao<br>PlanTerra!</h1>
+            <form>
+                <input type="text" id="nome" placeholder="Nome de Usuário" class="user" required>
+                <input type="password" id="senha" placeholder="Senha" class="senha1" required>
+                <button type="button" class="entrar-btn" onclick="logar()">ENTRAR</button>
+            </form>
+            <a href="" class="esqueceu-btn">Esqueceu sua senha?</a>
+            <a href="cadastro.html" class="criar-btn">Criar uma conta</a>
+        </div>
+    </div>
+</body>
+</html>
+<script>
+    function logar() {
+    let nome = document.getElementById("nome").value;
+    let senha = document.getElementById("senha").value;
+ 
+    if(nome === "Admin" && senha === "Admin"){
+        alert("Login realizado com sucesso");
+        location.href = "index.html";
+    } else if (nome === "" || senha === ""){
+        alert("Preencha todos os campos");
+    } else{
+        alert("Usuário ou senha inválida");
+    }
+}
+ 
+</script>
